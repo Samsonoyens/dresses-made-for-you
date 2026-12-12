@@ -1,0 +1,6 @@
+{
+  "name": "LookUnik Textiles and Clothing Enterprise",
+  "description": "Bespoke fashion, authentic textiles, traditional African wear, and custom tailoring enterprise. Discover elegance, uniqueness, and make direct customer enquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
